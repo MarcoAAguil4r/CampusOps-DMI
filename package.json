@@ -19,9 +19,9 @@
     "test:coverage:week11": "jest --no-watchman --cacheDirectory .jest-cache --ci --runInBand --coverage --coverageReporters=json-summary --coverageReporters=text --collectCoverageFrom=src/course-evaluation/index.ts --coverageThreshold='{\"global\":{\"branches\":60,\"functions\":65,\"lines\":70,\"statements\":70}}' course-tests/smoke.test.tsx course-tests/public/week-01.test.ts course-tests/public/week-02.test.ts course-tests/public/week-03.test.ts course-tests/public/week-04.test.ts course-tests/public/week-05.test.ts course-tests/public/week-06.test.ts course-tests/public/week-08.test.ts course-tests/public/week-09.test.ts course-tests/public/week-10.test.ts course-tests/public/week-11.test.ts",
     "audit:ci": "npm audit --omit=dev --audit-level=critical",
     "bundle:release": "expo export --platform android --output-dir dist/export",
-    "native:generate": "expo prebuild --platform android --no-install",
+    "native:generate": "node tools/prebuild-android.cjs",
     "package:android:ci": "npm run native:generate && ./android/gradlew -p android assembleDebug",
-    "package:android": "npm run native:generate && ./android/gradlew -p android assembleRelease",
+    "package:android": "node tools/package-android-release.cjs",
     "test:geocoding-live": "node tools/geocoding-adapter-live-check.cjs",
     "test:retry-lost-resolution": "node tools/retry-lost-resolution-check.cjs"
   },
