@@ -32,7 +32,7 @@ make run
 
 ## Actividades semanales
 
-Cada paquete semanal agrega el enunciado dirigido al alumno, su test público y un workflow de feedback. Copia únicamente los archivos indicados por el paquete y ejecuta:
+Cada paquete semanal agrega el enunciado dirigido al alumno, su test público y un workflow de feedback. Para semana 13, consulta [la actividad](docs/assignments/week-13.md), [la guía de repositorio](docs/assignments/week-13-repository.md) y [la rúbrica](docs/assignments/week-13-rubric.md). Copia únicamente los archivos indicados por el paquete y ejecuta:
 
 ```bash
 make verify-week-01
@@ -40,7 +40,7 @@ make public-test-week-01
 make evidence-week-01
 ```
 
-Sustituye `01` por la semana efectiva correspondiente. No edites tests o workflows para ocultar fallos. Consulta `docs/EVIDENCE_CONTRACT.md` y `docs/SUBMISSION.md` antes de entregar.
+Sustituye `01` por la semana efectiva correspondiente. Para semana 13 usa `make verify-week-13`, `make public-test-week-13` y, después de crear la etiqueta local, `make evidence-week-13`. No edites tests o workflows para ocultar fallos. Consulta `docs/EVIDENCE_CONTRACT.md` y `docs/SUBMISSION.md` antes de entregar.
 
 ## Identidad, entrega y seguridad
 
